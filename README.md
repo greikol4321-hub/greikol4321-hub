@@ -8,29 +8,29 @@
   <a href="mailto:greikolamador@gmail.com">Correo</a>
 </p>
 
-Greikol Quesada desarrolla sitios web y sistemas para empresas y centros educativos de Costa Rica. Su trabajo abarca la venta de entradas, el control de acceso y la gestión de excursiones.
+Greikol Quesada desarrolla aplicaciones web para empresas y centros educativos de Costa Rica. Sus proyectos abarcan la venta de entradas, el control de acceso y la gestión de excursiones.
 
 ## Proyectos seleccionados
 
-### 01　Taquilla
+### [<img src="./assets/readme/taquilla.png" width="100%" alt="01 · Taquilla — Control de accesos">](https://portafolio-greikol.vercel.app/#proyectos)
 
-Cada sede administra sus eventos, ventas y personal de forma independiente. El sistema genera un código QR por entrada y registra su uso en la puerta para evitar ingresos duplicados.
+Cada sede administra sus eventos, ventas y personal. Taquilla genera un código QR por entrada y registra su uso en la puerta para evitar ingresos duplicados.
 
 **Python · Flask · Supabase**　 [Ver código](https://github.com/greikol4321-hub/taquilla) · [Ver capturas](https://portafolio-greikol.vercel.app/#proyectos)
 
-### 02　Jungle Wildlife Tours
+### [<img src="./assets/readme/jungle.png" width="100%" alt="02 · Jungle Wildlife Tours — Turismo">](https://jungle-wildlife-tours.vercel.app/es)
 
-Catálogo en español e inglés para guías de Manuel Antonio. Los visitantes comparan recorridos, precios y duración antes de contactar al guía por WhatsApp. El equipo actualiza las excursiones desde un panel administrativo.
+Los visitantes comparan excursiones en Manuel Antonio en español o inglés y contactan al guía por WhatsApp. El equipo actualiza el catálogo desde un panel de administración.
 
 **Next.js · TypeScript · Supabase**　 [Ver sitio](https://jungle-wildlife-tours.vercel.app/es)
 
-### 03　Entradas CTPM
+### [<img src="./assets/readme/entradas.png" width="100%" alt="03 · Entradas CTPM — Eventos">](https://entradas-ctpm.vercel.app/)
 
-Para el baile del CTP de Matapalo, las familias eligen entre gradas y mesas y adjuntan el comprobante de SINPE Móvil. Una vez verificado el pago, reciben su entrada con código QR por WhatsApp.
+Las familias eligen gradas o mesas para el baile del CTP de Matapalo. Tras la verificación del pago por SINPE Móvil, reciben su entrada con código QR por WhatsApp.
 
 **Python · Flask · Supabase**　 [Ver sitio](https://entradas-ctpm.vercel.app/) · [Ver código](https://github.com/greikol4321-hub/entradas-ctpm)
 
-### 04　Evaluación de ferias
+### [<img src="./assets/readme/ferias.png" width="100%" alt="04 · Evaluación de ferias — Educación">](https://evaluacion-ferias.vercel.app/)
 
 Dos colegios utilizan esta plataforma para asignar proyectos estudiantiles a los jueces, registrar observaciones y consolidar los resultados en informes PDF.
 
@@ -38,6 +38,17 @@ Dos colegios utilizan esta plataforma para asignar proyectos estudiantiles a los
 
 ## Perfil profesional
 
-Técnico medio en Desarrollo Web por el CTP de Quepos. Durante su práctica de 320 horas en el **Hotel Parador**, Greikol desarrolló un sistema de inventario para el departamento de TI y brindó soporte técnico. En **Yovoytech Costa Rica** creó sitios web para proyectos de arquitectura y asistentes virtuales.
+Greikol es técnico medio en Desarrollo Web por el CTP de Quepos.
 
-[Ver portafolio completo ↗](https://portafolio-greikol.vercel.app/)
+- **Hotel Parador · 2026** — Durante su práctica de 320 horas desarrolló un sistema de inventario para el departamento de TI y brindó soporte técnico.
+- **Yovoytech Costa Rica · 2025** — Desarrolló sitios web para proyectos de arquitectura y creó asistentes virtuales.
+
+<a href="https://portafolio-greikol.vercel.app/#contacto">
+  <img src="./assets/readme/contacto.png" width="100%" alt="Contacto · Greikol Quesada">
+</a>
+
+<p align="center">
+  <a href="mailto:greikolamador@gmail.com">greikolamador@gmail.com</a>　·　
+  <a href="https://wa.me/50661272074">WhatsApp</a>　·　
+  <a href="https://www.linkedin.com/in/greikol/">LinkedIn</a>
+</p>
