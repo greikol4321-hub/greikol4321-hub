@@ -1,29 +1,27 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg?v=5" width="100%" alt="Greikol — software útil para colegios y negocios">
+  <img src="./assets/readme/hero.svg?v=6" width="100%" alt="Greikol Quesada · Desarrollo web en Costa Rica">
 </p>
 
-## Visión general
+## Greikol Quesada
 
-Soy Greikol, de Quepos. Hago sistemas pequeños que la gente usa de verdad. Me gustan las soluciones ágiles, sin enredos y con interfaces limpias que cualquiera entiende sin manual. Prefiero algo que funcione rápido y resuelva un problema concreto de la comunidad o un negocio local, antes que una idea grande que nunca sale.
-
-Si ayuda en el día a día y no pide cosas raras para usarse, para mí ya vale.
+Soy técnico medio en Desarrollo Web de Parrita, Costa Rica. Desarrollo sitios y sistemas para turismo, educación y operaciones. Durante mi práctica de 320 horas en el Hotel Parador desarrollé un sistema de inventario para el departamento de TI.
 
 ## Proyectos
 
-- **Entradas CTPM** — Venta para el Gran Baile del CTP Matapalo. Resuelve filas y pagos con SINPE, comprobante y QR de un solo uso con plano real de 12 mesas. · `Flask`, `Supabase`, `Vercel`, `Pillow`, `qrcode` · **[demo](https://entradas-ctpm.vercel.app)** · **[código](https://github.com/greikol4321-hub/entradas-ctpm)**
+### [Jungle Wildlife Tours](https://jungle-wildlife-tours.vercel.app/es)
+Sitio turístico en español e inglés para explorar excursiones en Manuel Antonio y consultar disponibilidad por WhatsApp. Incluye un panel administrativo para el equipo.
 
-- **Jungle Wildlife Tours** — Web para guías de la selva. Cambia una plantilla genérica por fotos reales, reservas sin vueltas y panel para el equipo. · `Astro`, `Next.js`, `Tailwind`, `TypeScript`, `Supabase` · **[demo](https://jungle-wildlife-tours.vercel.app)** · **[código](https://github.com/greikol4321-hub/jungle-wildlife-tours)**
+**Tecnologías** · Next.js, TypeScript, Supabase · Código privado
 
-- **Taquilla** — Sistema de entradas QR por lugar. Vendedor genera, portero escanea y admin ve todo, cada uno en su lugar. · `Flask`, `Supabase`, `Vercel` · **[demo](https://taquilla-quepos.vercel.app)** · **[código](https://github.com/greikol4321-hub/taquilla)**
+### [Entradas CTPM](https://entradas-ctpm.vercel.app/)
+Sistema para el Gran Baile del CTP de Matapalo. Permite elegir localidades, enviar un comprobante de SINPE Móvil y recibir una entrada con código QR tras la revisión del pago.
 
-## Stack tecnológico
+**Tecnologías** · Python, Flask, Supabase, Vercel · [Ver código](https://github.com/greikol4321-hub/entradas-ctpm)
 
-`Flask` · `Supabase (Postgres + Storage)` · `Vercel` · `Pillow` · `qrcode` · `Astro` · `Next.js` · `Tailwind` · `TypeScript` · `Python` · `psycopg` · `pydantic`
+### [Taquilla](https://github.com/greikol4321-hub/taquilla)
+Sistema para gestionar entradas en distintas sedes. El vendedor genera el QR, el personal de acceso lo valida con la cámara y el administrador consulta los registros por sede.
 
-Lo uso porque ya lo probé en producción y no me ha dado problemas, no por moda.
+**Tecnologías** · Python, Flask, Supabase
 
----
-
-<p align="center">
-  <a href="https://entradas-ctpm.vercel.app">entradas-ctpm</a> · <a href="https://jungle-wildlife-tours.vercel.app">jungle</a> · Quepos, Costa Rica
-</p>
+### Evaluación de ferias
+Plataforma utilizada en dos colegios para registrar evaluaciones y generar reportes en PDF.

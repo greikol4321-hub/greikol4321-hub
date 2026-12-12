@@ -6,22 +6,22 @@
   <g opacity="0.05"><path d="M0 52 H1200 M0 104 H1200 M0 156 H1200 M0 208 H1200 M0 260 H1200 M0 312 H1200" stroke="#0f172a" stroke-width="1"/><path d="M52 0 V360 M104 0 V360 M156 0 V360 M208 0 V360 M260 0 V360 M312 0 V360 M364 0 V360 M416 0 V360 M468 0 V360 M520 0 V360 M572 0 V360 M624 0 V360 M676 0 V360 M728 0 V360 M780 0 V360 M832 0 V360 M884 0 V360 M936 0 V360 M988 0 V360 M1040 0 V360 M1092 0 V360 M1144 0 V360" stroke="#0f172a" stroke-width="0.5"/></g>
   <!-- left -->
   <g transform="translate(44 38)">
-    <text x="0" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748b">QUEPOS · COSTA RICA — 2025·2026</text>
+    <text x="0" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#64748b">PARRITA · COSTA RICA</text>
     <text x="0" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" letter-spacing="-1.4" fill="#0f172a">Greikol</text>
-    <text x="0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#334155">Sistemas pequeños que la gente usa</text>
-    <text x="0" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#334155">de verdad. Sin manual.</text>
+    <text x="0" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#334155">Desarrollo web para turismo,</text>
+    <text x="0" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="400" fill="#334155">educación y operaciones.</text>
     <g transform="translate(0 152)">
       <rect x="0" y="0" width="108" height="26" rx="13" fill="#0f172a"/><text x="54" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#fff">FLASK · PYTHON</text>
       <rect x="116" y="0" width="106" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="169" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">SUPABASE</text>
       <rect x="230" y="0" width="88" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="274" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">VERCEL</text>
-      <rect x="326" y="0" width="96" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="374" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">ASTRO · NEXT</text>
+      <rect x="326" y="0" width="96" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="374" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">NEXT.JS</text>
     </g>
     <g transform="translate(0 192)">
       <rect x="0" y="0" width="96" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="48" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">TAILWIND</text>
       <rect x="104" y="0" width="104" height="26" rx="13" fill="#fff" stroke="#e2e8f0" stroke-width="1.2"/><text x="156" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0f172a">TYPESCRIPT</text>
     </g>
     <g transform="translate(0 232)">
-      <circle cx="6" cy="6" r="3.5" fill="#16a34a"/><text x="18" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#475569">en producción · 3 deploys</text>
+      <circle cx="6" cy="6" r="3.5" fill="#16a34a"/><text x="18" y="10" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#475569">proyectos seleccionados</text>
     </g>
   </g>
   <!-- right: general system map -->
@@ -30,8 +30,8 @@
       <rect x="0" y="0" width="520" height="304" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
       <rect x="18" y="18" width="484" height="34" rx="8" fill="#0f172a"/>
       <circle cx="34" cy="35" r="5" fill="#334155"/><circle cx="50" cy="35" r="5" fill="#334155"/><circle cx="66" cy="35" r="5" fill="#334155"/>
-      <text x="84" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" fill="#cbd5e1" letter-spacing="0.6">sistemas · producción</text>
-      <text x="484" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7" fill="#64748b">● live</text>
+      <text x="84" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" fill="#cbd5e1" letter-spacing="0.6">sistemas · proyectos</text>
+      <text x="484" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7" fill="#64748b">web</text>
       <!-- three app modules -->
       <g transform="translate(18 66)">
         <rect x="0" y="0" width="154" height="96" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.1"/>
@@ -67,9 +67,9 @@
           <path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" />
           <path d="M9 17v1a3 3 0 0 0 6 0v-1" />
         </g>
-        <text x="10" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="700" fill="#0f172a">Avisos</text>
-        <text x="10" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="7.5" fill="#475569">Sin caos de WhatsApp</text>
-        <text x="10" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="6.5" fill="#94a3b8">TypeScript · Flask</text>
+        <text x="10" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" font-weight="700" fill="#0f172a">Entradas</text>
+        <text x="10" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="7.5" fill="#475569">Localidades y pagos</text>
+        <text x="10" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="6.5" fill="#94a3b8">Python · Flask</text>
       </g>
       <!-- flow -->
       <g transform="translate(18 176)">
@@ -91,6 +91,6 @@
   <g transform="translate(44 322)">
     <text x="0" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="600" fill="#94a3b8">greikol4321-hub</text>
     <text x="120" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#cbd5e1">—</text>
-    <text x="132" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" fill="#475569">Quepos · Costa Rica</text>
+    <text x="132" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" fill="#475569">Parrita · Costa Rica</text>
   </g>
 </svg>
