@@ -25,3 +25,5 @@ Sistema para gestionar entradas en distintas sedes. El vendedor genera el QR, el
 
 ### Evaluación de ferias
 Plataforma utilizada en dos colegios para registrar evaluaciones y generar reportes en PDF.
+
+[Ver código en GitHub · melissafrutosumana-ctrl](https://github.com/melissafrutosumana-ctrl/EvaluacionFerias)
