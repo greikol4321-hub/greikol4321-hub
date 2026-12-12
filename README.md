@@ -1,29 +1,43 @@
+<a href="https://portafolio-greikol.vercel.app/">
+  <img src="./assets/readme/greikol.png" width="100%" alt="Greikol Quesada · Desarrollador web en Parrita, Costa Rica">
+</a>
+
 <p align="center">
-  <img src="./assets/readme/hero.svg?v=6" width="100%" alt="Greikol Quesada · Desarrollo web en Costa Rica">
+  <a href="https://portafolio-greikol.vercel.app/"><strong>Portafolio</strong></a>　·　
+  <a href="https://www.linkedin.com/in/greikol/">LinkedIn</a>　·　
+  <a href="mailto:greikolamador@gmail.com">Correo</a>
 </p>
 
-## Greikol Quesada
+Greikol Quesada desarrolla sitios web y sistemas para empresas y centros educativos de Costa Rica. Su trabajo abarca la venta de entradas, el control de acceso y la gestión de excursiones.
 
-Soy técnico medio en Desarrollo Web de Parrita, Costa Rica. Desarrollo sitios y sistemas para turismo, educación y operaciones. Durante mi práctica de 320 horas en el Hotel Parador desarrollé un sistema de inventario para el departamento de TI.
+## Proyectos seleccionados
 
-## Proyectos
+### 01　Taquilla
 
-### [Jungle Wildlife Tours](https://jungle-wildlife-tours.vercel.app/es)
-Sitio turístico en español e inglés para explorar excursiones en Manuel Antonio y consultar disponibilidad por WhatsApp. Incluye un panel administrativo para el equipo.
+Cada sede administra sus eventos, ventas y personal de forma independiente. El sistema genera un código QR por entrada y registra su uso en la puerta para evitar ingresos duplicados.
 
-**Tecnologías** · Next.js, TypeScript, Supabase · Código privado
+**Python · Flask · Supabase**　 [Ver código](https://github.com/greikol4321-hub/taquilla) · [Ver capturas](https://portafolio-greikol.vercel.app/#proyectos)
 
-### [Entradas CTPM](https://entradas-ctpm.vercel.app/)
-Sistema para el Gran Baile del CTP de Matapalo. Permite elegir localidades, enviar un comprobante de SINPE Móvil y recibir una entrada con código QR tras la revisión del pago.
+### 02　Jungle Wildlife Tours
 
-**Tecnologías** · Python, Flask, Supabase, Vercel · [Ver código](https://github.com/greikol4321-hub/entradas-ctpm)
+Catálogo en español e inglés para guías de Manuel Antonio. Los visitantes comparan recorridos, precios y duración antes de contactar al guía por WhatsApp. El equipo actualiza las excursiones desde un panel administrativo.
 
-### [Taquilla](https://github.com/greikol4321-hub/taquilla)
-Sistema para gestionar entradas en distintas sedes. El vendedor genera el QR, el personal de acceso lo valida con la cámara y el administrador consulta los registros por sede.
+**Next.js · TypeScript · Supabase**　 [Ver sitio](https://jungle-wildlife-tours.vercel.app/es)
 
-**Tecnologías** · Python, Flask, Supabase
+### 03　Entradas CTPM
 
-### Evaluación de ferias
-Plataforma utilizada en dos colegios para registrar evaluaciones y generar reportes en PDF.
+Para el baile del CTP de Matapalo, las familias eligen entre gradas y mesas y adjuntan el comprobante de SINPE Móvil. Una vez verificado el pago, reciben su entrada con código QR por WhatsApp.
 
-[Ver código en GitHub · melissafrutosumana-ctrl](https://github.com/melissafrutosumana-ctrl/EvaluacionFerias)
+**Python · Flask · Supabase**　 [Ver sitio](https://entradas-ctpm.vercel.app/) · [Ver código](https://github.com/greikol4321-hub/entradas-ctpm)
+
+### 04　Evaluación de ferias
+
+Dos colegios utilizan esta plataforma para asignar proyectos estudiantiles a los jueces, registrar observaciones y consolidar los resultados en informes PDF.
+
+[Ver sitio](https://evaluacion-ferias.vercel.app/) · [Ver código](https://github.com/melissafrutosumana-ctrl/EvaluacionFerias)
+
+## Perfil profesional
+
+Técnico medio en Desarrollo Web por el CTP de Quepos. Durante su práctica de 320 horas en el **Hotel Parador**, Greikol desarrolló un sistema de inventario para el departamento de TI y brindó soporte técnico. En **Yovoytech Costa Rica** creó sitios web para proyectos de arquitectura y asistentes virtuales.
+
+[Ver portafolio completo ↗](https://portafolio-greikol.vercel.app/)
